@@ -1,6 +1,8 @@
 """Memory profiling tests for BundleParser hot paths."""
 
 import pytest
+
+pytest.importorskip("wrknv.memray.runner", reason="wrknv extra not installed")
 from wrknv.memray.runner import run_memray_stress
 
 pytestmark = [pytest.mark.memray, pytest.mark.slow]

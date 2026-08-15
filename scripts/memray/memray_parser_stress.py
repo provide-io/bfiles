@@ -12,8 +12,8 @@ import os
 os.environ.setdefault("LOG_LEVEL", "ERROR")
 
 import datetime
-import tempfile
 from pathlib import Path
+import tempfile
 
 from bfiles.parser import BundleParser
 

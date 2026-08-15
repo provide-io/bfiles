@@ -78,8 +78,8 @@ clean = "rm -rf .mutmut-cache html/"
 
 [tasks.ci]
 _default = [
-    "quality",
-    "test",
+    "ci.quality",
+    "ci.test",
     "build",
 ]
 test = [

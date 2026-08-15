@@ -11,10 +11,9 @@ import os
 
 os.environ.setdefault("LOG_LEVEL", "ERROR")
 
-import datetime
 import io
-import tempfile
 from pathlib import Path
+import tempfile
 
 from bfiles.config import BfilesConfig
 from bfiles.metadata import FileMetadata
@@ -53,7 +52,7 @@ def main() -> None:
                 writer.format_metadata(1, meta, config.root_dir)
 
         # Stress: metadata creation + formatting in a tight loop
-        for cycle in range(CYCLES):
+        for _cycle in range(CYCLES):
             buf = io.StringIO()
             for idx, fp in enumerate(sample_files, start=1):
                 meta = FileMetadata.from_path(fp, config)

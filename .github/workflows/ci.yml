@@ -16,6 +16,7 @@ jobs:
     uses: provide-io/ci-tooling/.github/workflows/python-ci.yml@v0
     with:
       python-version: '3.11'
+      use-wrknv: true
       coverage-threshold: 0
       run-security: true
       run-secret-scan: true
